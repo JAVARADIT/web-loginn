@@ -8,7 +8,6 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600;700&display=swap"
       rel="stylesheet"
@@ -23,64 +22,58 @@
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
-
-  <!-- Checkout Modal -->
-  <div class="checkout-modal" id="checkoutModal">
-    <div class="checkout-box">
-      <h2>Checkout</h2>
-
-      <div class="checkout-items" id="checkoutItems">
-        <p>Belum ada pesanan</p>
-      </div>
-
-      <div class="checkout-total">
-        Total: <span id="totalPrice">IDR 0</span>
-      </div>
-
-      <button class="checkout-btn">Bayar Sekarang</button>
-    </div>
-  </div>
-
-  <div class="success-popup" id="successPopup">
-  <div class="success-box">
-    <h2>✅ Checkout Berhasil</h2>
-    <p>Pesanan kamu sedang diproses ☕</p>
-    <button onclick="closePopup()">OK</button>
-  </div>
-</div>
-
   <body>
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+      <div class="checkout-box">
+        <h2>Checkout</h2>
+        <div class="checkout-items" id="checkoutItems">
+          <p>Belum ada pesanan</p>
+        </div>
+        <div class="checkout-total">
+          Total: <span id="totalPrice">IDR 0</span>
+        </div>
+        <button class="checkout-btn">Bayar Sekarang</button>
+      </div>
+    </div>
+
+    <!-- Success Popup -->
+    <div class="success-popup" id="successPopup">
+      <div class="success-box">
+        <h2>✅ Checkout Berhasil</h2>
+        <p>Pesanan kamu sedang diproses ☕</p>
+        <button onclick="closePopup()">OK</button>
+      </div>
+    </div>
+
     <!-- Navbar -->
-    <body>
+    <nav class="navbar">
+      <a href="#home" class="navbar-logo">javane<span>coffee</span>.</a>
 
-<!-- Navbar -->
-<nav class="navbar">
-  <a href="#" class="navbar-logo">javane<span>coffee</span>.</a>
+      <div class="navbar-nav">
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
 
-  <div class="navbar-nav">
-    <a href="#home">Beranda</a>
-    <a href="#about">Tentang Kami</a>
-    <a href="#menu">Menu</a>
-    <a href="#contact">Kontak</a>
-  </div>
-
-  <div class="navbar-extra">
-   <a href="#" id="dark-mode-toggle">
-      <i data-feather="moon"></i>
-    </a>
-    <a href="#">
-      <i data-feather="search"></i>
-    </a>
-    <a href="#" class="cart-icon">
-      <i data-feather="shopping-cart"></i>
-      <span class="cart-count">0</span>
-    </a>
-    <a href="#" id="hamburger-menu">
-      <i data-feather="menu"></i>
-    </a>
- </div>
-</nav>
-
+      <div class="navbar-extra">
+        <a href="javascript:void(0)" id="dark-mode-toggle">
+          <i data-feather="moon"></i>
+        </a>
+        <a href="javascript:void(0)">
+          <i data-feather="search"></i>
+        </a>
+        <!-- Mengubah href agar tidak loncat ke atas saat diklik -->
+        <a href="javascript:void(0)" class="cart-icon">
+          <i data-feather="shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </a>
+        <a href="javascript:void(0)" id="hamburger-menu">
+          <i data-feather="menu"></i>
+        </a>
+      </div>
+    </nav>
 
     <!-- Hero Section -->
     <section class="hero" id="home" data-aos="fade-down">
@@ -93,17 +86,15 @@
 
       <main class="content">
         <h1>Mari Nikmati Secangkir Coffee <span>Javane</span></h1>
-
         <p>
           Nikmati aroma kopi terbaik dengan cita rasa autentik dan suasana
           nyaman untuk menemani harimu.
         </p>
-
-        <a href="#" class="cta" id="buyNow">Beli Sekarang</a>
+        <a href="#menu" class="cta" id="buyNow">Beli Sekarang</a>
       </main>
     </section>
 
-    <!-- About -->
+    <!-- About Section -->
     <section id="about" class="about" data-aos="fade-up">
       <h2><span>Tentang</span> Kami</h2>
 
@@ -119,13 +110,11 @@
 
         <div class="about-content">
           <h3>Kenapa Milih Coffee Kami?</h3>
-
           <p>
             Kami menggunakan biji kopi pilihan berkualitas tinggi yang diproses
             dengan penuh ketelitian untuk menghasilkan rasa kopi yang nikmat dan
             aroma yang khas.
           </p>
-
           <p>
             Javane Coffee menghadirkan suasana nyaman, pelayanan ramah, dan cita
             rasa autentik yang cocok untuk menemani waktu santai, belajar,
@@ -135,39 +124,51 @@
       </div>
     </section>
 
-    <!-- Menu -->
+    <!-- Menu Section -->
     <section id="menu" class="menu" data-aos="fade-up">
       <h2><span>Menu</span> Kami</h2>
-
       <p>Nikmati berbagai pilihan menu kopi terbaik dengan cita rasa khas.</p>
 
       <div class="row">
         <div class="menu-card">
-<img src="img/dani-ZLqxSzvVr7I-unsplash.jpg" class="menu-card-img" />
-<h3 class="menu-card-title">Espresso</h3>
-<p class="menu-card-price">IDR 25.000</p>
-<button class="buy-btn">Beli</button>
-</div>
+          <img src="img/dani-ZLqxSzvVr7I-unsplash.jpg" class="menu-card-img" />
+          <h3 class="menu-card-title">Espresso</h3>
+          <p class="menu-card-price">IDR 25.000</p>
+          <!-- PERBAIKAN: Menambahkan data-name dan data-price agar terbaca JavaScript -->
+          <button class="buy-btn" data-name="Espresso" data-price="25000">
+            Beli
+          </button>
+        </div>
 
-<div class="menu-card">
-  <img src="img/Es-Kopi-Kenangan-Mantan-2.jpg" class="menu-card-img" />
-  <h3 class="menu-card-title">coffee kenangan mantan </h3>
-  <p class="menu-card-price">IDR 19.000</p>
-  <button class="buy-btn">Beli</button>
-</div>
+        <div class="menu-card">
+          <img src="img/Es-Kopi-Kenangan-Mantan-2.jpg" class="menu-card-img" />
+          <h3 class="menu-card-title">Coffee Kenangan Mantan</h3>
+          <p class="menu-card-price">IDR 19.000</p>
+          <!-- PERBAIKAN: Menambahkan data-name dan data-price -->
+          <button
+            class="buy-btn"
+            data-name="Coffee Kenangan Mantan"
+            data-price="19000"
+          >
+            Beli
+          </button>
+        </div>
 
-  <div class="menu-card">
-<img src="img/OIP (5).jpg" class="menu-card-img" />
-<h3 class="menu-card-title">americano</h3>
-<p class="menu-card-price">IDR 21.000</p>
-<button class="buy-btn">Beli</button>
-</div>
+        <div class="menu-card">
+          <img src="img/OIP (5).jpg" class="menu-card-img" />
+          <h3 class="menu-card-title">Americano</h3>
+          <p class="menu-card-price">IDR 21.000</p>
+          <!-- PERBAIKAN: Menambahkan data-name dan data-price -->
+          <button class="buy-btn" data-name="Americano" data-price="21000">
+            Beli
+          </button>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact -->
+    <!-- Contact Section -->
     <section id="contact" class="contact" data-aos="fade-up">
       <h2><span>Kontak</span> Kami</h2>
-
       <p>Hubungi kami untuk informasi lebih lanjut dan pemesanan.</p>
 
       <div class="row">
@@ -201,69 +202,40 @@
     </section>
 
     <!-- Footer -->
-  <footer>
-  <div class="socials">
-    <a href="#"><i data-feather="instagram"></i></a>
-    <a href="#"><i data-feather="twitter"></i></a>
-    <a href="#"><i data-feather="facebook"></i></a>
-  </div>
-
-  <div class="links">
-    <a href="#home">Home</a>
-    <a href="#about">Tentang Kami</a>
-    <a href="#menu">Menu</a>
-    <a href="#contact">Kontak</a>
-  </div>
-
-  <div class="credit">
-    <p>Created by <a href="#">Javane Coffee</a> | &copy; 2026</p>
-  </div>
-</footer>
-
-      <div class="navbar-extra">
-        <a href="#"><i data-feather="search"></i></a>
-
-        <a href="#" class="cart-icon">
-          <i data-feather="shopping-cart"></i>
-          <span class="cart-count">0</span>
-        </a>
-
-        <a href="#" id="hamburger-menu">
-          <i data-feather="menu"></i>
-        </a>
+    <footer>
+      <div class="socials">
+        <a href="javascript:void(0)"><i data-feather="instagram"></i></a>
+        <a href="javascript:void(0)"><i data-feather="twitter"></i></a>
+        <a href="javascript:void(0)"><i data-feather="facebook"></i></a>
       </div>
 
-      <a href="javascript:void(0)" class="cart-icon">
-        <i data-feather="shopping-cart"></i>
-        <span class="cart-count">0</span>
-      </a>
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
 
       <div class="credit">
-        <p>Created by <a href="#">Javane Coffee</a> | &copy; 2026</p>
+        <p>Created by <a href="#home">Javane Coffee</a> | &copy; 2026</p>
       </div>
     </footer>
 
-    <!-- Feather Icons -->
-    <!-- Feather Icons -->
-<script>
-  feather.replace();
-</script>
+    <!-- Scripts -->
+    <script>
+      feather.replace();
+    </script>
 
-<!-- AOS -->
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        once: true,
+        duration: 2000,
+      });
+    </script>
 
-<script>
-  AOS.init({
-    once: true,
-    duration: 2000,
-  });
-</script>
-<!-- JS -->
-<script src="js/script.js"></script>
-</body>
-</html>
-
-    <!-- JS -->
+    <!-- Custom JS -->
     <script src="js/script.js"></script>
   </body>
 </html>
